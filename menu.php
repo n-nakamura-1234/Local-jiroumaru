@@ -1,5 +1,5 @@
 <!-- wp:html -->
-<h2 class="title">おすすめメニュー</h2>
+<h2 class="title">おすすめメニュー1</h2>
 <div class="subtitle">Recommended</div>
 <div class="container-wrapper mb0" style="padding: 0;">
     <div>[metaslider id="123"]</div>
